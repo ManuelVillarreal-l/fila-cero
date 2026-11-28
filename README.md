@@ -12,6 +12,8 @@
 | Swagger | https://filacero-backend.onrender.com/swagger-ui.html |
 | Wiki (SRS) | https://github.com/ManuelVillarreal-l/fila-cero/wiki |
 | Historias de usuario | [docs/historias](docs/historias/00-resumen.md) · [Issues](https://github.com/ManuelVillarreal-l/fila-cero/issues) |
+| Proyecto Visual Paradigm | [diagramas/vpp/FilaCero.vpp](diagramas/vpp/FilaCero.vpp) |
+| Presentación | [docs/FilaCero-Exposicion.pptx](docs/FilaCero-Exposicion.pptx) · [guía de sustentación](docs/03-sustentacion.md) |
 
 ![Pantallas de Fila Cero](docs/capturas/app-inicio-escritorio.png)
 
