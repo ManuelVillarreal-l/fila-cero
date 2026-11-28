@@ -1,11 +1,11 @@
 **Fila Cero**
 
-- [[Inicio|Home]]
-- [[01 Introducción|01-Introduccion]]
-- [[02 Descripción general|02-Descripcion-general]]
-- [[03 Requisitos funcionales|03-Requisitos-funcionales]]
-- [[04 Requisitos no funcionales|04-Requisitos-no-funcionales]]
-- [[05 Historias de usuario|05-Historias-de-usuario]]
+- [Inicio](Home)
+- [01 Introducción](01-Introduccion)
+- [02 Descripción general](02-Descripcion-general)
+- [03 Requisitos funcionales](03-Requisitos-funcionales)
+- [04 Requisitos no funcionales](04-Requisitos-no-funcionales)
+- [05 Historias de usuario](05-Historias-de-usuario)
   - [[HU_001]]
   - [[HU_002]]
   - [[HU_003]]
@@ -26,5 +26,5 @@
   - [[HU_018]]
   - [[HU_019]]
   - [[HU_020]]
-- [[06 Diseño y arquitectura|06-Diseno-y-arquitectura]]
-- [[07 Pruebas y despliegue|07-Pruebas-y-despliegue]]
+- [06 Diseño y arquitectura](06-Diseno-y-arquitectura)
+- [07 Pruebas y despliegue](07-Pruebas-y-despliegue)

@@ -6,12 +6,12 @@ Esta wiki sigue la estructura de una especificación de requisitos de software (
 
 | Página | Contenido |
 |---|---|
-| [[01 Introducción|01-Introduccion]] | Propósito, alcance, definiciones y referencias |
-| [[02 Descripción general|02-Descripcion-general]] | Perspectiva, actores, restricciones y supuestos |
-| [[03 Requisitos funcionales|03-Requisitos-funcionales]] | RF_001 a RF_022 y reglas de negocio |
-| [[04 Requisitos no funcionales|04-Requisitos-no-funcionales]] | RNF_001 a RNF_014 |
-| [[05 Historias de usuario|05-Historias-de-usuario]] | 20 historias, 61 puntos, con criterios Gherkin y mockups |
-| [[06 Diseño y arquitectura|06-Diseno-y-arquitectura]] | Las vistas UML, patrones GRASP y GoF, trazabilidad |
-| [[07 Pruebas y despliegue|07-Pruebas-y-despliegue]] | JUnit, Postman, CI, Render, Atlas y Vercel |
+| [01 Introducción](01-Introduccion) | Propósito, alcance, definiciones y referencias |
+| [02 Descripción general](02-Descripcion-general) | Perspectiva, actores, restricciones y supuestos |
+| [03 Requisitos funcionales](03-Requisitos-funcionales) | RF_001 a RF_022 y reglas de negocio |
+| [04 Requisitos no funcionales](04-Requisitos-no-funcionales) | RNF_001 a RNF_014 |
+| [05 Historias de usuario](05-Historias-de-usuario) | 20 historias, 61 puntos, con criterios Gherkin y mockups |
+| [06 Diseño y arquitectura](06-Diseno-y-arquitectura) | Las vistas UML, patrones GRASP y GoF, trazabilidad |
+| [07 Pruebas y despliegue](07-Pruebas-y-despliegue) | JUnit, Postman, CI, Render, Atlas y Vercel |
 
 **Enlaces:** [App](https://fila-cero.vercel.app) · [Swagger](https://filacero-backend.onrender.com/swagger-ui.html) · [Repositorio](https://github.com/ManuelVillarreal-l/fila-cero) · [Issues](https://github.com/ManuelVillarreal-l/fila-cero/issues)
