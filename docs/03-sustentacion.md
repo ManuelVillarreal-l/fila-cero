@@ -14,7 +14,7 @@ Guía para presentar el proyecto, hacer la demo y responder preguntas o cambios 
 | 4:20 | Vista funcional | Subsistema con 12 componentes, puertos, interfaces provistas (lollipop) y requeridas (socket); «delegate» desde los puertos de frontera. |
 | 5:20 | Vista lógica | Herencia Usuario → Cliente/Asesor/Administrador, interfaz PoliticaPrioridad con 3 estrategias (polimorfismo), enumeraciones, multiplicidades y GRASP. |
 | 6:20 | Vista de desarrollo | Capas Presentacion_Controller → Negocio_Service → Datos_Repository, más Modelo_de_Dominio. El controlador nunca toca repositorios. |
-| 7:00 | Vista de despliegue | Tres capas: navegadores + Vercel, API en Docker sobre Render, MongoDB Atlas. |
+| 7:00 | Vista de despliegue | Tres capas: navegadores + Vercel, API en Docker sobre Render, MongoDB Atlas (arquitectura prevista; el despliegue está pendiente). |
 | 7:40 | Secuencias y estados | HU_008 con `alt` (422 cerrado, 409 turno activo, 201 creado) y HU_013; ciclo de vida del turno (State). |
 | 8:40 | Patrones | Strategy, Simple Factory, State, Observer, Chain of Responsibility, Repository, DTO e inyección de dependencias. |
 | 9:20 | Demo | Ver la sección 2. |
@@ -29,7 +29,7 @@ Guía para presentar el proyecto, hacer la demo y responder preguntas o cambios 
 6. `admin@filacero.co / Admin123*` abre el tablero de indicadores.
 7. Swagger (`/swagger-ui.html`): login y `POST /api/turnos`.
 
-Si Render está dormido, abrir `/api/estado` 1 minuto antes de exponer.
+La demo se hace en local: antes de exponer, correr `docker compose up --build` y abrir `http://localhost:5173` (app) y `http://localhost:8080/swagger-ui.html` (Swagger).
 
 ## 3. Cambios en vivo más probables
 

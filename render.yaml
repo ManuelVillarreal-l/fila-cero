@@ -13,6 +13,6 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: CORS_ORIGENES
-        value: https://fila-cero.vercel.app,http://localhost:5173
+        value: http://localhost:5173   # al desplegar, agregar la URL real del frontend en Vercel
       - key: DATOS_PRUEBA
         value: "true"

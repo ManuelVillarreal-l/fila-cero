@@ -7,9 +7,8 @@
 
 | | Enlace |
 |---|---|
-| App desplegada | https://fila-cero.vercel.app |
-| API desplegada | https://filacero-backend.onrender.com/api/estado |
-| Swagger | https://filacero-backend.onrender.com/swagger-ui.html |
+| Ejecutar la app | Localmente con Docker: ver [Cómo ejecutarlo](#cómo-ejecutarlo) (app en `http://localhost:5173`, Swagger en `http://localhost:8080/swagger-ui.html`) |
+| Despliegue en la nube | Pendiente: ver [Despliegue](#despliegue) |
 | Wiki (SRS) | https://github.com/ManuelVillarreal-l/fila-cero/wiki |
 | Historias de usuario | [docs/historias](docs/historias/00-resumen.md) · [Issues](https://github.com/ManuelVillarreal-l/fila-cero/issues) |
 | Proyecto Visual Paradigm | [diagramas/vpp/FilaCero.vpp](diagramas/vpp/FilaCero.vpp) |
@@ -43,7 +42,7 @@ Todas las reglas están en [docs/02-requisitos.md](docs/02-requisitos.md).
 | Base de datos | MongoDB 7 (MongoDB Atlas en la nube) |
 | Pruebas | JUnit 5 + Mockito, Postman/Newman (71 peticiones por historia de usuario) |
 | Frontend | React 18 + Vite, React Router, diseño responsive *mobile first* |
-| Infraestructura | Docker, Render, Vercel, GitHub Actions (CI y keep-alive) |
+| Infraestructura | Docker, GitHub Actions (CI); despliegue previsto en Render y Vercel |
 | Diseño | Visual Paradigm Community Edition 18.1 |
 
 ## Arquitectura
@@ -180,10 +179,12 @@ Errores con formato uniforme y mensaje en español: 400 (datos inválidos), 401 
 ## Pruebas
 
 - **Unitarias** (`backend/src/test`): prioridades y fábrica, cola de atención y tiempo estimado, ciclo de vida del turno (State), citas, cliente preferencial, módulo, tablero, `TurnoServicio` y `AtencionServicio` con Mockito.
-- **API** (`postman/`): 71 peticiones organizadas por HU con aserciones automáticas. Importa `FilaCero.postman_collection.json` y el entorno `FilaCero-Local` o `FilaCero-Render`.
+- **API** (`postman/`): 71 peticiones organizadas por HU con aserciones automáticas. Importa `FilaCero.postman_collection.json` y el entorno `FilaCero-Local` (o `FilaCero-Render`, cambiando `baseUrl` por la URL del servicio cuando esté desplegado).
 - **CI** (`.github/workflows/ci.yml`): en cada push compila, corre las pruebas unitarias, levanta la API contra un MongoDB real y ejecuta la colección con Newman; también compila el frontend.
 
 ## Despliegue
+
+> **Estado:** el despliegue en la nube está **pendiente**. Por ahora la aplicación se ejecuta localmente (ver [Cómo ejecutarlo](#cómo-ejecutarlo)). Las URL públicas se agregarán aquí cuando el servicio esté publicado.
 
 | Parte | Plataforma | Configuración |
 |---|---|---|
@@ -191,7 +192,7 @@ Errores con formato uniforme y mensaje en español: 400 (datos inválidos), 401 
 | Base de datos | MongoDB Atlas M0 | La cadena de conexión **no** está en el repositorio |
 | Frontend | Vercel | Carpeta raíz `frontend`, variable `VITE_API_URL` |
 
-El plan gratis de Render duerme el servicio tras 15 minutos; `keep-alive.yml` lo visita cada 10 minutos de 6 a. m. a 10 p. m.
+Al desplegar, agregar la URL del frontend a `CORS_ORIGENES` en Render y la URL del backend a `VITE_API_URL` en Vercel. El plan gratis de Render duerme el servicio tras 15 minutos sin uso.
 
 ## Autor
 
