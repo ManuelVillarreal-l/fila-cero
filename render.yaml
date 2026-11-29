@@ -1,18 +1,13 @@
-# Blueprint de Render: crea el servicio web del backend desde backend/Dockerfile.
+# Blueprint de Render: un solo servicio web con la aplicación, la API y MongoDB (Dockerfile de la raíz).
 services:
   - type: web
-    name: filacero-backend
+    name: fila-cero-banco-galeras
     runtime: docker
-    rootDir: backend
     dockerfilePath: ./Dockerfile
     plan: free
     healthCheckPath: /api/estado
     envVars:
-      - key: MONGODB_URI
-        sync: false        # cadena de conexión de MongoDB Atlas (se pone en el panel de Render)
       - key: JWT_SECRET
         generateValue: true
-      - key: CORS_ORIGENES
-        value: http://localhost:5173   # al desplegar, agregar la URL real del frontend en Vercel
       - key: DATOS_PRUEBA
         value: "true"

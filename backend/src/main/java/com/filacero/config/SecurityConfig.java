@@ -39,6 +39,8 @@ public class SecurityConfig {
                 .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/swagger-ui.html", "/swagger-ui/**", "/v3/api-docs/**", "/api/estado").permitAll()
+                        // Pantallas de la aplicación web (React) cuando se sirven desde el mismo servicio
+                        .requestMatchers(req -> !req.getRequestURI().startsWith("/api/")).permitAll()
                         .requestMatchers("/api/auth/**").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/sucursales/**", "/api/tramites/**", "/api/pantalla/**").permitAll()
                         .requestMatchers("/api/kiosco/**").permitAll()

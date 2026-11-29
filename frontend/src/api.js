@@ -1,5 +1,6 @@
 // Cliente HTTP de la API de Fila Cero. Todas las pantallas pasan por aquí.
-export const API_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8080').replace(/\/$/, '');
+// Si VITE_API_URL viene vacía (despliegue en un solo servicio) la API se llama en el mismo dominio.
+export const API_URL = (import.meta.env.VITE_API_URL ?? 'http://localhost:8080').replace(/\/$/, '');
 
 let tokenActual = null;
 export function usarToken(token) {
